@@ -1,0 +1,17 @@
+# Goal
+string text
+ros2_piper_tts/PiperSynthesisOptions options
+bool use_default_options
+uint8 output_format
+bool publish_audio
+string output_wav_path
+---
+# Result
+bool success
+string message
+uint32 total_samples
+float32 duration_sec
+string output_wav_path
+---
+# Feedback
+uint32 samples_generated

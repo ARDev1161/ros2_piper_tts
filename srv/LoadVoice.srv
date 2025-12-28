@@ -1,0 +1,8 @@
+string model_path
+string config_path
+string espeak_data_path
+string config_json
+---
+bool success
+string message
+ros2_piper_tts/PiperVoiceInfo voice

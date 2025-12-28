@@ -1,0 +1,4 @@
+int32 speaker_id
+float32 length_scale
+float32 noise_scale
+float32 noise_w_scale

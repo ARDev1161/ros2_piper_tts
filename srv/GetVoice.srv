@@ -1,0 +1,4 @@
+---
+bool success
+string message
+ros2_piper_tts/PiperVoiceInfo voice

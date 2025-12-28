@@ -1,0 +1,5 @@
+repositories:
+  piper1-gpl:
+    type: git
+    url: https://github.com/OHF-Voice/piper1-gpl.git
+    version: main
